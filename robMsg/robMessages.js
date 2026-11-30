@@ -494,6 +494,7 @@ Blockly.Msg.TAB_CONFIGURATION = 'Robot configuration';
 Blockly.Msg.POPUP_ABOUT_TEXT = 'Open Roberta Lab is a cloud-based graphical programming environment that enables children and young people to program robots and microcontrollers without technical barriers. The platform is open source: Its source code is publicly available, and contributions and suggestions from the community are welcome.';
 /// about dialog text - Explains who operates and develops the Open Roberta Lab and how source code changes are released.
 Blockly.Msg.POPUP_ABOUT_TEXT_EDUCATION = 'Roberta Education gGmbH operates the Open Roberta Lab on servers in Germany and continuously develops the platform. Changes to the source code are reviewed and tested before they are released.';
+Blockly.Msg.CONFIGURATION_MODIFIED = '(modified)';
 Blockly.Msg.POPUP_ABOUT_TEXT_GOOG = 'Open Roberta was initiated in collaboration with Google Germany to reduce the hurdles for students, teachers and schools programming educational robots.</a>';
 Blockly.Msg.POPUP_ABOUT_TEXT_NRW = 'As part of the project »AI Algorithms in Computer Science Education«, the Ministry for Schools and Education of the State of North Rhine-Westphalia is funding the integration of Artificial Neural Networks into the Open Roberta Lab as well as the development of suitable learning content and materials on Artificial Intelligence.';
 Blockly.Msg.POPUP_STARTUP_START = 'back to robot/system selection';
@@ -1158,6 +1159,7 @@ Blockly.Msg.YOUNGER_THEN_14 = 'I am younger than 16!';
 Blockly.Msg.OLDER_THEN_14 = 'I am 16 or older than 16!';
 Blockly.Msg.ORA_USER_ACTIVATION_SENT_MAIL_SUCCESS = 'We send a mail to you, please check your mailbox!';
 Blockly.Msg.ORA_USER_ACTIVATION_SENT_MAIL_FAIL = 'Sorry, we cannot send a mail to you, please contact »support@roberta.education«';
+Blockly.Msg.ORA_USER_CREATE_SUCCESS_ACTIVATION_MAIL_FAIL = 'Your account was created, but the activation email could not be sent. You can update your email or resend the activation link under Login → Change.';
 Blockly.Msg.ORA_USER_ACTIVATION_SUCCESS = 'Your account is successfully verified! Please login!';
 Blockly.Msg.ORA_ACCOUNT_NOT_ACTIVATED_TO_SHARE = 'Your are not allowed to share. Please activate your account! <br><a href="https://www.roberta-home.de/index.php?id=138&L=1" target="_blank">Further information ...</a>';
 Blockly.Msg.ORA_USER_DEACTIVATION_SUCCESS = 'Your account is currently not verified, please check your mailbox!';
@@ -1345,13 +1347,17 @@ Blockly.Msg.SENSOR_ACCELEROMETER_Z_GETSAMPLE_TOOLTIP_SENSEBOX = 'Returns the acc
 Blockly.Msg.SENSOR_ODOMETRY_GETSAMPLE_TOOLTIP = 'Returns the current position on a specific axis in cm or the orientation. Odometry values are reset every program start.';
 Blockly.Msg.SENSOR_ODOMETRY_RESET_TOOLTIP = 'Resets the current position on a specific axis or the orientation.';
 Blockly.Msg.SENSOR_OPTICAL_GETSAMPLE_TOOLTIP = 'Returns the current reading for a optical sensors specific output cable.';
-
 Blockly.Msg.SENSOR_GESTURE_UP_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is upright.';
 Blockly.Msg.SENSOR_GESTURE_DOWN_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is down.';
 Blockly.Msg.SENSOR_GESTURE_FACE_UP_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is face up.';
 Blockly.Msg.SENSOR_GESTURE_FACE_DOWN_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is face down.';
 Blockly.Msg.SENSOR_GESTURE_SHAKE_GETSAMPLE_TOOLTIP = 'Returns »true« if it is shaken.';
 Blockly.Msg.SENSOR_GESTURE_FREEFALL_GETSAMPLE_TOOLTIP = 'Returns »true« if it is free falling.';
+Blockly.Msg.SENSOR_GESTURE_FRONT_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is on the front side.';
+Blockly.Msg.SENSOR_GESTURE_BACK_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is on the back side.';
+Blockly.Msg.SENSOR_GESTURE_LEFT_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is tilted to the left.';
+Blockly.Msg.SENSOR_GESTURE_RIGHT_GETSAMPLE_TOOLTIP = 'Returns »true« if the posture is tilted to the right.';
+Blockly.Msg.SENSOR_GESTURE_TAPPED_GETSAMPLE_TOOLTIP = 'Returns »true« if it is tapped.';
 Blockly.Msg.RIGHT = 'right';
 Blockly.Msg.LEFT = 'left';
 Blockly.Msg.BOTTOM_RIGHT = 'bottom right';
