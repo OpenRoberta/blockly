@@ -102,7 +102,11 @@ Blockly.Blocks['robConf_generic'] = {
         if (confBlock.inputs) {
             for (var i = 0; i < confBlock.inputs.length; i++) {
                 var textFieldName = confBlock.inputs[i][0];
-                var textField = new Blockly.FieldTextInput(confBlock.inputs[i][1]);
+                var validator = undefined;
+                if (textFieldName === 'BRICK_WHEEL_DIAMETER' || textFieldName === 'BRICK_TRACK_WIDTH' || textFieldName === 'WHEEL_BASE') {
+                    validator = Blockly.FieldTextInput.nonnegativeNumberValidator;
+                }
+                var textField = new Blockly.FieldTextInput(confBlock.inputs[i][1], validator);
                 this.appendDummyInput().setAlign(Blockly.ALIGN_RIGHT).appendField(Blockly.Msg[confBlock.inputs[i][0]]).appendField(textField, textFieldName);
             }
         }
