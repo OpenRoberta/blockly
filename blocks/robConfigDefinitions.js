@@ -1347,6 +1347,21 @@ confBlocks.differentialdrive.spike = {
     title: 'DIFFERENTIALDRIVE',
     inputs: [
         ['BRICK_WHEEL_DIAMETER', '5.6'],
+        ['BRICK_TRACK_WIDTH', '8.2']
+    ],
+    ports: [
+        ['MOTOR_LEFT', 'MOTOR_L'],
+        ['MOTOR_RIGHT', 'MOTOR_R']
+    ],
+    pins: Blockly.Blocks.robConfigDefinitions['spikePorts'],
+    sensor: false,
+    standardPins: ['A', 'B'],
+    inbuilt: true
+};
+confBlocks.differentialdrive.rcj = {
+    title: 'DIFFERENTIALDRIVE',
+    inputs: [
+        ['BRICK_WHEEL_DIAMETER', '5.6'],
         ['BRICK_TRACK_WIDTH', '11.5']
     ],
     ports: [
@@ -1358,7 +1373,6 @@ confBlocks.differentialdrive.spike = {
     standardPins: ['A', 'B'],
     inbuilt: true
 };
-confBlocks.differentialdrive.rcj = confBlocks.differentialdrive.spike;
 
 confBlocks.led = {};
 confBlocks.led.arduino = {
