@@ -1682,7 +1682,7 @@ Blockly.Msg.SOURCE_CODE_EDITOR_CLOSE_CONFIRMATION = 'All your changes will be lo
 Blockly.Msg.CLEAR = 'clear';
 Blockly.Msg.ACCELEROMETER_TOOLTIP = 'Represents an accelerometer.';
 Blockly.Msg.POPUP_CREATE_BOOKMARK = 'Create a browser bookmark now to save your robot selection!';
-Blockly.Msg.POPUP_BACKGROUND_STORAGE = 'The Open Roberta Lab can automatically load your simulation background on your next visits. For this purpose, we will save data in the Local Storage on your computer. <a href="https://www.roberta-home.de/en/privacy-policy-open-roberta-lab/" target="_blank">More information in our privacy policy.</a>';
+Blockly.Msg.POPUP_BACKGROUND_STORAGE = 'The Open Roberta Lab can automatically load your simulation background on your next visits. For this purpose, we will save data in the Local Storage on your computer. <a href="https://test.roberta.education/en/legal-information/data-protection" target="_blank">More information in our privacy policy.</a>';
 
 Blockly.Msg.MOTIONKIT = 'MotionKit';
 Blockly.Msg.MOTIONKIT_SINGLE_TOOLTIP = 'Sets the selected MotionKit motor/motors to the specified direction.';
